@@ -10,7 +10,7 @@ env:
   IMAGE_NAME: alpine-base
   IMAGE_PLATFORMS: linux/amd64,linux/arm64
   # Актуальная ветка Alpine; 3.22.7 сохраняется для PHP 8.2
-  ALPINE_CURRENT: 3.24.4
+  ALPINE_CURRENT: 3.25.1
   ALPINE_LEGACY: 3.22.7
 
 jobs:
